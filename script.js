@@ -16,5 +16,19 @@ function getComputerChoice(){//func to get computer turn//
 
 }
 
-
-getComputerChoice();
+function getPlayerChoice(){//funct to get human player turn//
+    player_choice = prompt("Rock(r), paper(p) or scissors(s)?: ")
+    if (player_choice==="r"){
+        console.log("rock");
+        return("rock")
+    }
+    else if (player_choice==="p"){
+        console.log("paper");
+        return("paper")
+    }
+    else if (player_choice==="s"){
+        console.log("scissors");
+        return("scissors")
+    }else{getPlayerChoice()}
+}
+getPlayerChoice();
